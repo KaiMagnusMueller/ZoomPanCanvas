@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button id="drag-move" class="button" onclick="dragMoveBtn(event)">Drag</button>
+        <button id="create-rectangle" class="button" onclick="createRectBtn(event)">Rectangle</button>
+        <button id="create-tri" class="button" onclick="createTriBtn(event)">Triangle</button>
+        <input type="color" name="" id="setcolor" value="#CCBF35" onchange="updateColor(event)" oninput="updateColor(event)">
+    </div>
+
+
+    <canvas id="canvas">
+    </canvas>
+</body>
+<script src="script.js"></script>
+
+</html>

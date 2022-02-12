@@ -1,0 +1,37 @@
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+canvas {
+  width: 100vw;
+  height: 100vh;
+}
+
+.toolbar {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.active {
+  /* background-color: aqua; */
+}
+
+.button {
+  height: 1.6rem;
+  -webkit-user-select: none;
+}
+
+.inactive {
+    pointer-events: none;
+    opacity: .4;
+}
+
+.test {
+    background-color: #cc8d3b;
+}
